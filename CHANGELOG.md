@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [2.2.3](https://github.com/D1g1talEntr0py/esbuild-plugin-swc-minify/compare/v2.2.2...v2.2.3) - 2026-12-23
+
+
+
+### Bug Fixes
+
+* **deps:** patch cross-spawn and minimatch advisories ([6d8e12d](https://github.com/D1g1talEntr0py/esbuild-plugin-swc-minify/commit/6d8e12d32bd508ad2d9a6f1e97d785fe54ec9566))
+
+
+
+
 ## [2.2.2](https://github.com/D1g1talEntr0py/esbuild-plugin-swc-minify/compare/v2.2.1...v2.2.2) - 2026-11-08
 
 
@@ -13,6 +24,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Bug Fixes
 
 * **deps:** patch minimatch globparts DoS vulnerability ([4762ec1](https://github.com/D1g1talEntr0py/esbuild-plugin-swc-minify/commit/4762ec14ba82f2a8fe2e56327faf490747b6c1af))
+
+
+### Chores
+
+* **release:** 2.2.2 [skip ci] ([4813865](https://github.com/D1g1talEntr0py/esbuild-plugin-swc-minify/commit/481386508583f70efaa835c8af420ca90660840f))
 
 
 
