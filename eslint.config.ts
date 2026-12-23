@@ -1,10 +1,11 @@
+import './scripts/eslint-typescript6.ts';
 import eslint from '@eslint/js';
 import { defineConfig } from 'eslint/config';
 import jsdoc from 'eslint-plugin-jsdoc';
 import tslint from 'typescript-eslint';
 import globals from 'globals';
 
-export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**', '*.config.ts', 'src/dts/@types', 'src/@types' ] }, {
+export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**', '*.config.ts' ] }, {
 	extends: [
 		eslint.configs.recommended,
 		jsdoc.configs['flat/recommended-typescript'],
@@ -16,7 +17,7 @@ export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**
 		globals: { ...globals['shared-node-browser'] },
 		parser: tslint.parser,
 		parserOptions: {
-			project: true,
+			projectService: true,
 			ecmaFeatures: {	impliedStrict: true	},
 			tsconfigRootDir: import.meta.dirname,
 			allowAutomaticSingleRunInference: true,
@@ -76,4 +77,7 @@ export default defineConfig({ ignores: [ 'node_modules/**', 'tests/**', 'dist/**
 			patterns: [{ group: ['typescript'], message: 'This module must not import TypeScript directly.' }]
 		}]
 	}
+}, {
+    ...tslint.configs.disableTypeChecked,
+    files: ['scripts/**/*.ts']
 });

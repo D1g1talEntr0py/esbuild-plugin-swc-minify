@@ -21,7 +21,7 @@
   "engines": {
     "node": ">=22.0.0"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.30.1",
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
     "access": "public"
@@ -50,15 +50,16 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@swc/core": "^1.16.22",
-    "@types/node": "^26.6.6",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@swc/core": "^1.16.32",
+    "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "esbuild": "^0.28.2",
-    "eslint": "^10.14.0",
-    "eslint-plugin-jsdoc": "^65.4.5",
-    "globals": "^17.14.0",
-    "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.72.1"
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.9.2",
+    "globals": "^17.15.1",
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.77.0",
+    "typescript6": "npm:@typescript/typescript6@^6.0.2"
   },
   "peerDependencies": {
     "@swc/core": ">=1.13.3",
